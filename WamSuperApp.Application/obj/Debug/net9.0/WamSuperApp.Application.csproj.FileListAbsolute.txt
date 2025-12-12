@@ -1,0 +1,15 @@
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\bin\Debug\net9.0\WamSuperApp.Application.deps.json
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\bin\Debug\net9.0\WamSuperApp.Application.dll
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\bin\Debug\net9.0\WamSuperApp.Application.pdb
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\bin\Debug\net9.0\WamSuperApp.Domain.dll
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\bin\Debug\net9.0\WamSuperApp.Domain.pdb
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\WamSuperApp.Application.csproj.AssemblyReference.cache
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\WamSuperApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\WamSuperApp.Application.AssemblyInfoInputs.cache
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\WamSuperApp.Application.AssemblyInfo.cs
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\WamSuperApp.Application.csproj.CoreCompileInputs.cache
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\WamSuper.10BA8C08.Up2Date
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\WamSuperApp.Application.dll
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\refint\WamSuperApp.Application.dll
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\WamSuperApp.Application.pdb
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Application\obj\Debug\net9.0\ref\WamSuperApp.Application.dll

@@ -1,0 +1,5 @@
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Infrastructure\obj\Debug\net9.0\WamSuperApp.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Infrastructure\obj\Debug\net9.0\WamSuperApp.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Infrastructure\obj\Debug\net9.0\WamSuperApp.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Infrastructure\obj\Debug\net9.0\WamSuperApp.Infrastructure.AssemblyInfo.cs
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Infrastructure\obj\Debug\net9.0\WamSuperApp.Infrastructure.csproj.CoreCompileInputs.cache

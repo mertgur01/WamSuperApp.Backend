@@ -1,0 +1,11 @@
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\bin\Debug\net9.0\WamSuperApp.Domain.deps.json
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\bin\Debug\net9.0\WamSuperApp.Domain.dll
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\bin\Debug\net9.0\WamSuperApp.Domain.pdb
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\obj\Debug\net9.0\WamSuperApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\obj\Debug\net9.0\WamSuperApp.Domain.AssemblyInfoInputs.cache
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\obj\Debug\net9.0\WamSuperApp.Domain.AssemblyInfo.cs
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\obj\Debug\net9.0\WamSuperApp.Domain.csproj.CoreCompileInputs.cache
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\obj\Debug\net9.0\WamSuperApp.Domain.dll
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\obj\Debug\net9.0\refint\WamSuperApp.Domain.dll
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\obj\Debug\net9.0\WamSuperApp.Domain.pdb
+C:\Users\mert.gur\.gemini\antigravity\scratch\WamSuperApp.Backend\src\WamSuperApp.Domain\obj\Debug\net9.0\ref\WamSuperApp.Domain.dll
